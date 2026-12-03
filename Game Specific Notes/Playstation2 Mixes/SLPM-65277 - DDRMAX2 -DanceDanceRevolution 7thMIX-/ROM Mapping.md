@@ -4,6 +4,11 @@ For the purpose of this document, "physical address" will refer to the address o
 
 The difference between physical and logical addresses is 0xFFF80
 
+IMPORTANT NOTE:
+Any function or data structure with an asterisk (*) next to a given name (function name, struct name, struct member name, etc.) 
+is not using the actual developer-given name, but instead  a descriptive name for the purpose of making its purposes/uses clear.  
+(AS OPPOSED to names found in debugging data and the like being applied appropriately)
+
 <pre>
 Physical Address(es):       Logical Address(es):        Description: 
 0x0011A010 - 0x0011A090     0x00219F90 - 0x0021A010     Function: 
