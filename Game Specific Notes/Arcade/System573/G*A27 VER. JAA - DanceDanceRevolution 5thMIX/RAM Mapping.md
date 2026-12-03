@@ -6,6 +6,9 @@ Bemani System573, an emulator that supports the Bemani System573, and many rever
 
 In this game, the difference between the physical, and logical addresses, is 0x80000000.
 
+IMPORTANT NOTE: Any function or data structure with an asterisk (*) next to a given name (function name, struct name, struct member name, etc.) is not using the actual developer-given name, but instead a descriptive name for the purpose of making its purposes/uses clear.
+(AS OPPOSED to names found in debugging data and the like being applied appropriately)
+
 <pre>
 Physical Address(es):      Logical Address(es):       Description:                                                          Size:
 0x000D8C88 -               0x800D8C88 -               g_game_w - global game work structure (g_game_w g_game_w)  
