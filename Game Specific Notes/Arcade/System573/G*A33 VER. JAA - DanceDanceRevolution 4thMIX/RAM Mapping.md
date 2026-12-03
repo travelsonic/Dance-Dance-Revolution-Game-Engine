@@ -6,6 +6,9 @@ Bemani System573, an emulator that supports the Bemani System573, and many rever
 
 In this game, the difference between the physical, and logical addresses, is 0x80000000.
 
+IMPORTANT NOTE: Any function or data structure with an asterisk (*) next to a given name (function name, struct name, struct member name, etc.) is not using the actual developer-given name, but instead a descriptive name for the purpose of making its purposes/uses clear.
+(AS OPPOSED to names found in debugging data and the like being applied appropriately)
+
 <pre>
 Physical Address(es):      Logical Address(es):       Description:                                                         Size:
 0x0016C978 - 0x0016E260    0x8016C978 - 0x8016E260    minfo_tab - global song metadata table (music_info minfo_tab[45])    6,380 bytes
