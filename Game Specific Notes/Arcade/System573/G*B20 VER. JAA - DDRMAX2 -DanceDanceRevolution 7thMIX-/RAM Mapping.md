@@ -11,7 +11,7 @@ IMPORTANT NOTE: Any function or data structure with an asterisk (*) next to a gi
 
 <pre>
 Physical Address(es):      Logical Address(es):       Description:                                                          Size:
-  0x0002C6C0 - 0x0002C6E4    0x8002C6C0 - 0x8002C6E4  Function: int get_input_triggered_bit_start(int pid)*                     36 bytes
+0x0002C6C0 - 0x0002C6E4    0x8002C6C0 - 0x8002C6E4    Function: int get_input_triggered_bit_start(int pid)*                     36 bytes
                                                        Purpose: Returns the bit for the start button trigger state from
                                                                 the current input buffer; the specific trigger buffer 
                                                                 the bit is pulled from determined by the value of pid.
