@@ -10,7 +10,7 @@ IMPORTANT NOTE: Any function or data structure with an asterisk (*) next to a gi
 (AS OPPOSED to names found in debugging data and the like being applied appropriately)
 
 <pre>
-Physical Address(es):      Logical Address(es):       Description:                                                          Size:
+Physical Address(es):      Logical Address(es):       Description:                                                                  Size:
 0x000E8640 -               0x800E8640 -               g_game_w - global game work structure (g_game_w g_game_w)  
-             0x000E8640                 0x800E8640    g_game_w.state                                                        2 bytes
+             0x000E8640                 0x800E8640    g_game_w.state                                                                    2 bytes
 </pre>
