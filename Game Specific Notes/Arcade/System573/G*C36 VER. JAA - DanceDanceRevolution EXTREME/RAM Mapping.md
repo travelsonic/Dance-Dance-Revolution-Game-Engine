@@ -11,6 +11,62 @@ IMPORTANT NOTE: Any function or data structure with an asterisk (*) next to a gi
 
 <pre>
 Physical Address(es):      Logical Address(es):       Description:                                                          Size:
+0x0002CCD4 - 0x0002CCF8    0x8002CCD4 - 0x8002CCF8    Function: int get_input_triggered_bit_start(int pid)*                   36 bytes
+                                                       Purpose: Returns the bit for the start button trigger state from
+                                                                the current input buffer; the specific trigger buffer 
+                                                                the bit is pulled from determined by the value of pid.
+0x0002CD1C - 0x0002CD40    0x8002CD1C - 0x8002CD40    Function: int get_input_triggered_bit_select_l(int pid)*                36 bytes
+                                                       Purpose: Returns the bit for the left select button trigger state 
+                                                                from the current input buffer; the specific trigger buffer 
+                                                                the bit is pulled from determined by the value of pid.
+0x0002CD40 - 0x0002CD64    0x8002CD40 - 0x8002CD64    Function: int get_input_triggered_bit_select_r(int pid)*                36 bytes
+                                                       Purpose: Returns the bit for the right select button trigger state 
+                                                                from the current input buffer; the specific trigger buffer 
+                                                                the bit is pulled from determined by the value of pid.
+0x0002CD64 - 0x0002CD88    0x8002CD64 - 0x8002CD88    Function: int get_input_held_bit_start(int pid)*                        36 bytes
+                                                       Purpose: Returns the bit for the start button held state 
+                                                                from the current input buffer; the specific held buffer 
+                                                                the bit is pulled from determined by the value of pid.
+0x0002CDAC - 0x0002CDD0    0x8002CDAC - 0x8002CDD0    Function: int get_input_held_bit_select_l(int pid)*                     36 bytes
+                                                       Purpose: Returns the bit for the left select button held state 
+                                                                from the current input buffer; the specific held buffer 
+                                                                the bit is pulled from determined by the value of pid.
+0x0002CDD0 - 0x0002CDF4    0x8002CDD0 - 0x8002CDF4    Function: int get_input_held_bit_select_r(int pid)*                     36 bytes
+                                                       Purpose: Returns the bit for the right select button held state 
+                                                                from the current input buffer; the specific held buffer 
+                                                                the bit is pulled from determined by the value of pid.
+0x0002CDF4 - 0x0002CE10    0x8002CDF4 - 0x8002CE10    Function: int get_input_triggered_bit_arrow_l(int pid)*                 28 bytes
+                                                       Purpose: Returns the bit for the left arrow trigger state from
+                                                                the current input buffer; the specific trigger buffer 
+                                                                the bit is pulled from determined by the value of pid.
+0x0002CE10 - 0x0002CE34    0x8002CE10 - 0x8002CE34    Function: int get_input_triggered_bit_arrow_r(int pid)*                 36 bytes
+                                                       Purpose: Returns the bit for the right arrow trigger state from
+                                                                the current input buffer; the specific trigger buffer 
+                                                                the bit is pulled from determined by the value of pid.
+0x0002CE34 - 0x0002CE58    0x8002CE34 - 0x8002CE58    Function: int get_input_triggered_bit_arrow_u(int pid)*                 36 bytes
+                                                       Purpose: Returns the bit for the up arrow trigger state from
+                                                                the current input buffer; the specific trigger buffer 
+                                                                the bit is pulled from determined by the value of pid.		
+0x0002CE58 - 0x0002CE7C    0x8002CE58 - 0x8002CE7C    Function: int get_input_triggered_bit_arrow_d(int pid)*                 36 bytes
+                                                       Purpose: Returns the bit for the down arrow trigger state from
+                                                                the current input buffer; the specific trigger buffer 
+                                                                the bit is pulled from determined by the value of pid.
+0x0002CEB4 - 0x0002CED0    0x8002CEB4 - 0x8002CED0    Function: int get_input_held_bit_arrow_l(int pid)*                      28 bytes
+                                                       Purpose: Returns the bit for the left arrow held state from
+                                                                the current input buffer; the specific held buffer 
+                                                                the bit is pulled from determined by the value of pid.	
+0x0002CED0 - 0x0002CEF4    0x8002CED0 - 0x8002CEF4    Function: int get_input_held_bit_arrow_r(int pid)*                      36 bytes
+                                                       Purpose: Returns the bit for the right arrow held state from
+                                                                the current input buffer; the specific held buffer 
+                                                                the bit is pulled from determined by the value of pid.	  								
+0x0002CEF4 - 0x0002CF18    0x8002CEF4 - 0x8002CF18    Function: int get_input_held_bit_arrow_u(int pid)*                      36 bytes
+                                                       Purpose: Returns the bit for the up arrow held state from
+                                                                the current input buffer; the specific held buffer 
+                                                                the bit is pulled from determined by the value of pid.	  
+0x0002CF18 - 0x0002CF3C    0x8002CF18 - 0x8002CF3C    Function: int get_input_held_bit_arrow_d(int pid)*                      36 bytes
+                                                       Purpose: Returns the bit for the down arrow held state from
+                                                                the current input buffer; the specific held buffer 
+                                                                the bit is pulled from determined by the value of pid.	  
 0x000F0028 -               0x800F0028 -               g_game_w - global game work structure (g_game_w g_game_w)  
-             0x000F0028                 0x800F0028    g_game_w.state                                                        2 bytes
+             0x000F0028                 0x800F0028    g_game_w.state                                                           2 bytes
 </pre>
